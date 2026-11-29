@@ -13,6 +13,8 @@ ORIGO is a platform focused only on TAR syndrome. It centralizes the knowledge b
 | D5 | Every claim carries an evidence label | Prevents confident but unsupported answers |
 | D6 | One private example case validates the system ("case zero") | Proves the dossier flow end to end without exposing it |
 | D7 | Private case data never enters this public repository | Health and genetic data are GDPR special-category data; public commits are practically impossible to erase |
+| D8 | The first version serves families with a recent diagnosis, in plain language | Existing references (for example Orphanet) are written for clinicians; families find them but cannot understand them |
+| D9 | Every plain-language sentence is checked against its source fragment, then reviewed by a person with a medical background | A model validating another model can share its blind spots; the source fragment is the reference, and a person catches subtle errors |
 
 ## Inspiration
 
@@ -36,7 +38,7 @@ ORIGO follows the approach of Polaris, a patient-led research system that organi
 The full list lives in [definition-backlog.md](definition-backlog.md). The ones below came out of the first definition session.
 
 - [ ] Interview a parent who went through a TAR diagnosis: what they knew, what they searched for, and what was missing.
-- [ ] Choose the first deliverable: knowledge base, specialist directory, or consultation document.
+- [x] Choose the first deliverable: plain-language answers to five family questions. See [first-deliverable.md](first-deliverable.md).
 - [x] Choose a license for code and for knowledge content: Apache-2.0 for code, CC BY 4.0 for knowledge content.
 - [ ] Define where private case data is stored and how ORIGO reads it.
 
