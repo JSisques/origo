@@ -33,9 +33,9 @@ These items block most of the others. Answer them first, in this order:
 ## P. Product
 
 - [ ] P1. Problem statement: what does a family or a person with TAR fail to find today, in one paragraph backed by the user research in U1?
-- [ ] P2. First audience: families with a new diagnosis, adults with TAR, or professionals?
-- [ ] P3. First deliverable: knowledge base, specialist directory, consultation document, or Q&A?
-- [ ] P4. Scope of the first version: what is in, what is explicitly out.
+- [x] P2. First audience: families with a recent TAR diagnosis. Technical content for researchers comes later. See [first-deliverable.md](first-deliverable.md).
+- [x] P3. First deliverable: plain-language answers to the five questions a family asks after a TAR diagnosis, each based on real literature with its source and reviewed by a professional before publishing. See [first-deliverable.md](first-deliverable.md).
+- [x] P4. Scope of the first version: the five questions only. Out for now: specialist directory, private dossier, consultation documents, researcher content. See [first-deliverable.md](first-deliverable.md).
 - [ ] P5. Success criteria: what observable fact means the first version worked?
 - [ ] P6. Languages: Spanish, English, or both from the start? Who translates medical content?
 - [ ] P7. Access model: fully public, accounts required, or both?
@@ -142,7 +142,7 @@ These items block most of the others. Answer them first, in this order:
 
 ## S. Scientific governance
 
-- [ ] S1. Scientific advisors: who reviews content, and how they are recruited.
+- [ ] S1. Scientific advisors: who reviews content, and how they are recruited. For the first version, one reviewer with a medical background is enough (five answers); still to confirm who.
 - [ ] S2. Review process for content before it is published.
 - [ ] S3. Corrections policy: how users report errors and how fixes are shown.
 - [ ] S4. Conflict of interest policy.
