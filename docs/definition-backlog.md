@@ -28,7 +28,7 @@ These items block most of the others. Answer them first, in this order:
 - [x] Evidence labels: verified, inferred, experimental, unverified, refuted. See [README](../README.md#evidence-labels).
 - [x] Data boundary: no real clinical or genetic data in the public repository. See [vision.md](vision.md), D7.
 - [x] Licenses: Apache-2.0 for code, CC BY 4.0 for knowledge content. See [README](../README.md#license).
-- [x] Repository: monorepo with Turborepo. Layout still open (A1).
+- [x] Repository: monorepo with pnpm and Turborepo, versioned with Release Please, dependencies updated by Renovate. Layout still open (A1).
 
 ## P. Product
 
@@ -109,7 +109,7 @@ These items block most of the others. Answer them first, in this order:
 ## A. Architecture and stack
 
 - [ ] A1. Turborepo layout: which apps and packages (for example web, API, ingestion workers, shared types, knowledge content).
-- [ ] A2. Package manager and Node version.
+- [x] A2. Package manager and Node version: pnpm 10.34.6 or later, Node 24 or later (`.nvmrc`).
 - [ ] A3. Backend framework (NestJS was proposed) and API style.
 - [ ] A4. Frontend framework (Next.js was proposed).
 - [ ] A5. Database and search: PostgreSQL with pgvector and full-text search, or something else.
@@ -121,13 +121,13 @@ These items block most of the others. Answer them first, in this order:
 
 ## E. Engineering practices
 
-- [ ] E1. CI checks: lint, typecheck, tests, build. Their names become required checks on `main`.
+- [x] E1. CI checks: `code` (format check, then lint, typecheck, test, and build of affected workspaces) and `commits` (commitlint over pull request commits). Both are required on `main`. See `.github/workflows/ci.yml`.
 - [ ] E2. Testing strategy per layer.
-- [ ] E3. Lint and format tools.
+- [ ] E3. Lint and format tools. Prettier is in place, with Husky hooks for commitlint, lint-staged, and `pnpm test:changed`; ESLint, TypeScript, and the test runner come with the first app.
 - [ ] E4. Check that blocks clinical or genomic files from being committed, beyond `.gitignore`.
 - [ ] E5. Secrets management.
-- [ ] E6. Versioning and releases.
-- [ ] E7. Dependency update policy.
+- [x] E6. Versioning and releases: Release Please, one version for the whole monorepo, starting at 0.1.0. See `release-please-config.json`.
+- [x] E7. Dependency update policy: Renovate with pinned versions, weekly on Monday, automerge for non-major updates outside 0.x. See `renovate.json`.
 - [ ] E8. CONTRIBUTING guide and code of conduct.
 - [ ] E9. Issue and PR templates.
 

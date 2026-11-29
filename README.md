@@ -1,5 +1,7 @@
 # ORIGO
 
+[![CI](https://github.com/JSisques/origo/actions/workflows/ci.yml/badge.svg)](https://github.com/JSisques/origo/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/JSisques/origo)](LICENSE)
+
 **Research beyond rarity.**
 
 ORIGO is an open research platform dedicated exclusively to TAR syndrome (thrombocytopenia with absent radius), for families, people living with TAR, and the professionals who care for them.
