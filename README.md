@@ -18,7 +18,7 @@ It gathers the published knowledge and literature on TAR in one place to bring c
 | Follow the research | Ongoing studies, new publications, and open questions on TAR and RBM8A |
 | Explore possible treatments | What the literature reports about therapies, surgery, and experimental approaches, with its level of evidence |
 | Find the right people | Specialists, centers, and research groups with published experience in TAR |
-| Prepare for the consultation | Documents a person can bring to a professional, so they do not have to explain highly technical matters themselves |
+| Prepare for the consultation | General explanations and questions a person can bring to a professional, so they do not have to explain highly technical matters themselves |
 
 ## The golden rule
 
@@ -59,6 +59,7 @@ Health and genetic data are special-category data under the GDPR. Private case d
 
 - [Project vision](docs/vision.md): decisions taken so far, knowledge areas, open questions, and what is out of scope.
 - [First deliverable](docs/first-deliverable.md): the five family questions the first version answers, how each answer is produced, and what is out of scope.
+- [Intended purpose](docs/intended-purpose.md): what ORIGO is and is not for, with the line between general information and decisions about a person.
 - [L1 regulation research](docs/research/l1-regulation.md): whether ORIGO falls under the EU medical device rules and the AI Act, feature by feature.
 - [Definition backlog](docs/definition-backlog.md): every product, data, AI, architecture, legal, and governance question still to answer, and the order to answer them.
 
@@ -90,6 +91,6 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/). Pul
 
 The CC BY 4.0 license covers only content that ORIGO writes: summaries, evidence classification, and structure. Cited publications keep their own copyright and license; ORIGO stores citations and metadata, not their full text.
 
-## Disclaimer
+## Intended purpose
 
-ORIGO is a research and information project. It is not a medical device and does not replace professional medical care.
+ORIGO provides general information about TAR syndrome, in plain language and based on scientific literature with its sources, for families, people living with TAR, and professionals. It does not replace a doctor and must not be used to make decisions about the diagnosis or treatment of a specific person. Questions about an individual case are referred to a professional. See [docs/intended-purpose.md](docs/intended-purpose.md).
