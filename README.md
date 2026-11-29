@@ -56,6 +56,7 @@ Health and genetic data are special-category data under the GDPR. Private case d
 ## Documentation
 
 - [Project vision](docs/vision.md): decisions taken so far, knowledge areas, open questions, and what is out of scope.
+- [Definition backlog](docs/definition-backlog.md): every product, data, AI, architecture, legal, and governance question still to answer, and the order to answer them.
 
 ## Contributing
 
