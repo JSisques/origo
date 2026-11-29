@@ -35,7 +35,7 @@ ORIGO follows the approach of Polaris, a patient-led research system that organi
 
 - [ ] Interview a parent who went through a TAR diagnosis: what they knew, what they searched for, and what was missing.
 - [ ] Choose the first deliverable: knowledge base, specialist directory, or consultation document.
-- [ ] Choose a license for code and for knowledge content.
+- [x] Choose a license for code and for knowledge content: Apache-2.0 for code, CC BY 4.0 for knowledge content.
 - [ ] Define where private case data is stored and how ORIGO reads it.
 
 ## Out of scope

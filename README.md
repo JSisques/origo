@@ -63,7 +63,12 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/). Pul
 
 ## License
 
-[TODO: choose a license for the code and for the knowledge content]
+| Part | License |
+|------|---------|
+| Code | [Apache-2.0](LICENSE) |
+| Knowledge content in `knowledge/` | [CC BY 4.0](knowledge/LICENSE) |
+
+The CC BY 4.0 license covers only content that ORIGO writes: summaries, evidence classification, and structure. Cited publications keep their own copyright and license; ORIGO stores citations and metadata, not their full text.
 
 ## Disclaimer
 
