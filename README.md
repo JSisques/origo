@@ -59,7 +59,22 @@ Health and genetic data are special-category data under the GDPR. Private case d
 
 ## Contributing
 
-Commits follow [Conventional Commits](https://www.conventionalcommits.org/). Pull requests are squash-merged and their branches are deleted after merge.
+Requirements: Node 24 or later (see `.nvmrc`) and pnpm 10.34.6 or later.
+
+```bash
+pnpm install
+pnpm format:check
+```
+
+`pnpm install` also installs the Git hooks:
+
+| Hook | Runs |
+|------|------|
+| `commit-msg` | commitlint with the Conventional Commits config |
+| `pre-commit` | lint-staged (Prettier on staged files) |
+| `pre-push` | `pnpm test:changed` (build and test of affected workspaces) |
+
+Commits follow [Conventional Commits](https://www.conventionalcommits.org/). Pull requests are squash-merged and their branches are deleted after merge. Release Please opens a release pull request from the commits on `main`, with one version for the whole monorepo. Renovate keeps dependencies up to date.
 
 ## License
 
