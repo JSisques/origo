@@ -133,7 +133,8 @@ These items block most of the others. Answer them first, in this order:
 
 ## L. Legal and compliance
 
-- [ ] L1. Medical device regulation: does ORIGO, or any part of it, qualify as medical device software under the EU MDR? The answer may constrain P3 and G7.
+- [x] L1. Medical device regulation: the first deliverable most likely does not qualify as medical device software, because it gives general information not directed to individual patients. Features that combine a person's data with medical knowledge to inform their care likely do, and need a specialist opinion before they are built. Under the AI Act, reviewed answers with a person holding editorial responsibility need no AI label; a chat interface must say it is an AI. See [research/l1-regulation.md](research/l1-regulation.md).
+- [ ] L1a. Intended purpose statement: one paragraph that every public text stays consistent with. Draft it from the implications in [research/l1-regulation.md](research/l1-regulation.md).
 - [ ] L2. GDPR: legal basis, data controller, records of processing, and whether a data protection impact assessment is needed.
 - [ ] L3. Privacy policy and terms of use.
 - [ ] L4. Medical disclaimer wording and where it appears.

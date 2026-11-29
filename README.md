@@ -59,6 +59,7 @@ Health and genetic data are special-category data under the GDPR. Private case d
 
 - [Project vision](docs/vision.md): decisions taken so far, knowledge areas, open questions, and what is out of scope.
 - [First deliverable](docs/first-deliverable.md): the five family questions the first version answers, how each answer is produced, and what is out of scope.
+- [L1 regulation research](docs/research/l1-regulation.md): whether ORIGO falls under the EU medical device rules and the AI Act, feature by feature.
 - [Definition backlog](docs/definition-backlog.md): every product, data, AI, architecture, legal, and governance question still to answer, and the order to answer them.
 
 ## Contributing
