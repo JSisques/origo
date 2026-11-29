@@ -1,0 +1,18 @@
+# Private case data: never commit real clinical or genetic data
+private/
+data/private/
+
+# Clinical and genomic file formats
+*.vcf
+*.vcf.gz
+*.bam
+*.bai
+*.cram
+*.fastq
+*.fastq.gz
+*.dcm
+
+# Secrets
+.env
+.env.*
+!.env.example

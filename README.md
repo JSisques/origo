@@ -1,0 +1,70 @@
+# ORIGO
+
+**Research beyond rarity.**
+
+ORIGO is an open research platform dedicated exclusively to TAR syndrome (thrombocytopenia with absent radius), for families, people living with TAR, and the professionals who care for them.
+
+It gathers the published knowledge and literature on TAR in one place to bring clarity. The name comes from *origo*, Latin for "origin": going back to the origin of the disease to understand it and find new therapeutic possibilities.
+
+> Status: project definition. There is no code to install or run yet.
+
+## What ORIGO does
+
+| Capability | What the user gets |
+|------------|--------------------|
+| Understand the disease | Explanations of TAR genetics, hematology, and skeletal development, each claim linked to its source |
+| Follow the research | Ongoing studies, new publications, and open questions on TAR and RBM8A |
+| Explore possible treatments | What the literature reports about therapies, surgery, and experimental approaches, with its level of evidence |
+| Find the right people | Specialists, centers, and research groups with published experience in TAR |
+| Prepare for the consultation | Documents a person can bring to a professional, so they do not have to explain highly technical matters themselves |
+
+## The golden rule
+
+**General questions get answers backed by literature. Individual decisions go to a professional.**
+
+| ORIGO answers, with sources | ORIGO refers to a professional |
+|-----------------------------|--------------------------------|
+| What do studies say about bone formation in TAR? | Does my child need a platelet transfusion? |
+| Are there documented methods to lengthen the forearm? | Should my child have this surgery? |
+| How do platelet counts evolve with age, according to the literature? | Is this result normal for me? |
+
+ORIGO never gives medical advice and never recommends a treatment for a specific person.
+
+## Evidence labels
+
+Every claim carries one label:
+
+| Label | Meaning |
+|-------|---------|
+| Verified | Backed by a primary source |
+| Inferred | Reasonable hypothesis derived from published results |
+| Experimental | Proposal that still needs validation |
+| Unverified | Pending review against sources |
+| Refuted | Contradicted by later evidence |
+
+## Data boundary
+
+| Public, in this repository | Never in this repository |
+|----------------------------|--------------------------|
+| Code and methodology | Real clinical or genetic data of any person |
+| Knowledge base built from public sources, with citations | Reports, lab results, imaging, sequencing files |
+| Patient dossier schema (fields only, no values) | Anything that links an identity to health data |
+| Synthetic example data | |
+
+Health and genetic data are special-category data under the GDPR. Private case data lives in separate storage that its owner controls, and `.gitignore` blocks the `private/` and `data/private/` folders plus common genomic and imaging formats (`.vcf`, `.bam`, `.cram`, `.fastq`, `.dcm`).
+
+## Documentation
+
+- [Project vision](docs/vision.md): decisions taken so far, knowledge areas, open questions, and what is out of scope.
+
+## Contributing
+
+Commits follow [Conventional Commits](https://www.conventionalcommits.org/). Pull requests are squash-merged and their branches are deleted after merge.
+
+## License
+
+[TODO: choose a license for the code and for the knowledge content]
+
+## Disclaimer
+
+ORIGO is a research and information project. It is not a medical device and does not replace professional medical care.
