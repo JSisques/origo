@@ -2,6 +2,8 @@
 
 ORIGO is a platform focused only on TAR syndrome. It centralizes the knowledge base and the published literature on TAR to bring clarity. People can ask about their own case: ORIGO answers in general terms, grounded in the literature, and refers concrete cases to professionals. It can also generate documents to bring to professionals, so people do not have to explain highly technical matters themselves.
 
+Features that use one person's data to inform decisions about that person (case questions answered from their data, documents built from their dossier) are long-term ideas. They are outside the current [intended purpose](intended-purpose.md) and need a regulatory opinion first.
+
 ## Decisions
 
 | # | Decision | Reason |
