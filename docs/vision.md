@@ -17,6 +17,8 @@ Features that use one person's data to inform decisions about that person (case 
 | D7 | Private case data never enters this public repository | Health and genetic data are GDPR special-category data; public commits are practically impossible to erase |
 | D8 | The first version serves families with a recent diagnosis, in plain language | Existing references (for example Orphanet) are written for clinicians; families find them but cannot understand them |
 | D9 | Every plain-language sentence is checked against its source fragment, then reviewed by a person with a medical background | A model validating another model can share its blind spots; the source fragment is the reference, and a person catches subtle errors |
+| D10 | The first version answers only from published literature, retrieved through a RAG; with no source fragment, it says so instead of answering | A RAG that cannot say "no information" fills the gap with invented answers; in a rare disease, gaps are common and are themselves useful to researchers |
+| D11 | Experience shared by families comes in a later phase, in a separate section that is never mixed with scientific evidence | What worked for one child is not evidence; collecting it needs consent, moderation, and anonymization |
 
 ## Inspiration
 

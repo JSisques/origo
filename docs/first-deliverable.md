@@ -18,7 +18,7 @@ Families with a recent TAR diagnosis, prenatal or at birth. Existing references 
 
 ## How each answer is produced
 
-1. Collect the source fragments that answer the question, each with its citation and evidence label.
+1. Collect the source fragments that answer the question, each with its citation and evidence label. Sources are published literature only. If no fragment answers the question, the answer says that no published information was found and refers the family to their care team; it never fills the gap.
 2. Write the plain-language answer. Every sentence links to the fragment it comes from.
 3. Check each sentence against its fragment: it must not state anything the fragment does not support.
 4. A person with a medical background reviews the full answer for errors and for anything that would confuse or mislead a family.
@@ -29,6 +29,7 @@ Families with a recent TAR diagnosis, prenatal or at birth. Existing references 
 | In | Out for now |
 |----|-------------|
 | The five answers above, in plain language | Specialist and center directory |
+| | Experience shared by other families (backlog K12) |
 | Sources and evidence labels for each sentence | Private patient dossier |
 | Review by a person with a medical background | Consultation documents for professionals |
 | | Technical content for researchers |
