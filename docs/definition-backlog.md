@@ -1,0 +1,167 @@
+# Definition backlog
+
+Everything ORIGO still has to define before and while building it. Each item is a question to answer, not a task to code. When an item is answered, check it, write the answer in one line, and link the document that holds the detail.
+
+Decided items stay in the list so the history is visible.
+
+## How to use this list
+
+1. Pick the next item from [Order of work](#order-of-work), not from the top of the file.
+2. Answer it in the relevant document (usually [vision.md](vision.md) or a new file in `docs/`).
+3. Check the box here and add the one-line answer.
+
+## Order of work
+
+These items block most of the others. Answer them first, in this order:
+
+1. P2: who the first audience is.
+2. P3: what the first deliverable is.
+3. P4: what is in and out of the first version.
+4. L1: whether ORIGO falls under medical device regulation.
+5. K1: which sources the first version reads.
+6. A1: how the Turborepo monorepo is laid out.
+
+## Already decided
+
+- [x] Scope: TAR syndrome only. See [vision.md](vision.md), D1.
+- [x] Golden rule: general questions answered with sources, individual decisions referred to a professional. See [vision.md](vision.md), D4.
+- [x] Evidence labels: verified, inferred, experimental, unverified, refuted. See [README](../README.md#evidence-labels).
+- [x] Data boundary: no real clinical or genetic data in the public repository. See [vision.md](vision.md), D7.
+- [x] Licenses: Apache-2.0 for code, CC BY 4.0 for knowledge content. See [README](../README.md#license).
+- [x] Repository: monorepo with Turborepo. Layout still open (A1).
+
+## P. Product
+
+- [ ] P1. Problem statement: what does a family or a person with TAR fail to find today, in one paragraph backed by the user research in U1?
+- [ ] P2. First audience: families with a new diagnosis, adults with TAR, or professionals?
+- [ ] P3. First deliverable: knowledge base, specialist directory, consultation document, or Q&A?
+- [ ] P4. Scope of the first version: what is in, what is explicitly out.
+- [ ] P5. Success criteria: what observable fact means the first version worked?
+- [ ] P6. Languages: Spanish, English, or both from the start? Who translates medical content?
+- [ ] P7. Access model: fully public, accounts required, or both?
+- [ ] P8. How ORIGO presents the golden rule in the interface, so a user understands why a question is referred.
+- [ ] P9. Consultation document: which sections, for which specialist (hematology, orthopedics, genetics), and in what format (PDF, print, shareable link)?
+- [ ] P10. Name, tagline, and how ORIGO describes itself to each audience.
+
+## U. User research
+
+- [ ] U1. Interview a parent who went through a TAR diagnosis: what they knew, what they searched for, what was missing.
+- [ ] U2. Interview at least one adult living with TAR about their current needs.
+- [ ] U3. Interview at least one professional (hematologist, orthopedic surgeon, or geneticist) about what document would actually help them.
+- [ ] U4. Interview guide and consent: what is asked, how answers are stored, and whether quotes can be published.
+- [ ] U5. Where to find interviewees: patient associations, communities, clinicians.
+
+## K. Knowledge base
+
+- [ ] K1. Sources for the first version: PubMed, Europe PMC, Orphanet, OMIM, ClinVar, ClinGen, ClinicalTrials.gov, OpenAlex. Which ones, and in what order?
+- [ ] K2. Terms of use of each source: what can be stored, cached, and redistributed.
+- [ ] K3. What ORIGO stores per publication: metadata, abstract, own summary, extracted claims. Full text is never stored without a license that allows it.
+- [ ] K4. Unit of knowledge: what a "claim" is, which fields it has, and how it links to its source fragment and version.
+- [ ] K5. Criteria for each evidence label: what exactly makes a claim verified versus inferred.
+- [ ] K6. Who assigns and reviews labels: a person, an agent, or both? Who has the final word?
+- [ ] K7. Contradictions: how two sources that disagree are shown.
+- [ ] K8. Update cadence: how often sources are checked for new publications, and how a refuted claim is handled.
+- [ ] K9. Deduplication: how the same study from several sources is detected.
+- [ ] K10. Knowledge areas and taxonomy: genetics, hematology, skeletal, research network, therapeutics. Final list and how topics are tagged.
+- [ ] K11. Glossary: plain-language definitions of terms such as thrombocytopenia, megakaryocyte, RBM8A, 1q21.1.
+
+## N. Research network and specialists
+
+- [ ] N1. Inclusion criteria: what makes a specialist, center, or group appear in ORIGO (published work, clinical experience, both)?
+- [ ] N2. Data about professionals: only public professional information, and how a person asks to be removed or corrected (GDPR).
+- [ ] N3. Geographic coverage: Spain first, Europe, or worldwide?
+- [ ] N4. Patient associations and communities to list and to contact.
+- [ ] N5. First research groups to contact, for example the Penn State group working on Rbm8a models and the authors of the TAR iPSC study. What does ORIGO offer them?
+- [ ] N6. Contact protocol: who writes, with what message, and what is promised.
+
+## PD. Patient dossier and private data
+
+- [ ] PD1. Dossier schema: blocks (genetics, hematology, anatomy, function, history) and their fields.
+- [ ] PD2. Where private data is stored: local encrypted folder, private repository, or a managed service.
+- [ ] PD3. How ORIGO reads private data without copying it into the public repository or logs.
+- [ ] PD4. Encryption at rest and in transit, and who holds the keys.
+- [ ] PD5. What leaves the dossier when an AI model is called: which provider sees which data, and under what terms.
+- [ ] PD6. Export and deletion: how a person gets all their data and deletes it.
+- [ ] PD7. Synthetic example case: what the public demo dossier looks like.
+- [ ] PD8. Case zero: which data of the private example case are used, and for what.
+
+## C. Community and cohort (later phase)
+
+- [ ] C1. Does ORIGO ever collect data from other people? If yes, under what legal basis.
+- [ ] C2. Informed consent model: what is consented, how it is withdrawn.
+- [ ] C3. Anonymization and pseudonymization rules before any data is shared.
+- [ ] C4. Ethics review: whether a research ethics committee is needed, and which one.
+- [ ] C5. Who can access cohort data, and under what agreement.
+
+## G. AI agents
+
+- [ ] G1. Which agents exist in the first version (literature, genetics, hematology, skeletal, therapeutics, clinical, evidence reviewer, orchestrator)? Start with fewer.
+- [ ] G2. Responsibilities and allowed sources of each agent.
+- [ ] G3. Orchestration: OpenCode or Gentle AI, or a custom orchestrator inside the monorepo?
+- [ ] G4. Model providers and models, and the criteria to choose them (quality, cost, data terms).
+- [ ] G5. Grounding rule: an agent cannot state a claim without a stored source fragment.
+- [ ] G6. Cross-review: how the evidence reviewer checks other agents' output.
+- [ ] G7. How the golden rule is enforced in agent answers (detect individual-decision questions and refer).
+- [ ] G8. Evaluation: test questions with expected answers, and how regressions are detected.
+- [ ] G9. Cost limits per query and per month.
+- [ ] G10. Logging: what is logged, and that no private data ends up in logs.
+
+## A. Architecture and stack
+
+- [ ] A1. Turborepo layout: which apps and packages (for example web, API, ingestion workers, shared types, knowledge content).
+- [ ] A2. Package manager and Node version.
+- [ ] A3. Backend framework (NestJS was proposed) and API style.
+- [ ] A4. Frontend framework (Next.js was proposed).
+- [ ] A5. Database and search: PostgreSQL with pgvector and full-text search, or something else.
+- [ ] A6. Storage for source documents and metadata.
+- [ ] A7. Ingestion workers: queue, scheduling, and retries.
+- [ ] A8. Hosting and environments (local, staging, production), and their cost.
+- [ ] A9. Authentication, if accounts exist (P7).
+- [ ] A10. Where the `knowledge/` content lives: files in the repository, the database, or both.
+
+## E. Engineering practices
+
+- [ ] E1. CI checks: lint, typecheck, tests, build. Their names become required checks on `main`.
+- [ ] E2. Testing strategy per layer.
+- [ ] E3. Lint and format tools.
+- [ ] E4. Check that blocks clinical or genomic files from being committed, beyond `.gitignore`.
+- [ ] E5. Secrets management.
+- [ ] E6. Versioning and releases.
+- [ ] E7. Dependency update policy.
+- [ ] E8. CONTRIBUTING guide and code of conduct.
+- [ ] E9. Issue and PR templates.
+
+## L. Legal and compliance
+
+- [ ] L1. Medical device regulation: does ORIGO, or any part of it, qualify as medical device software under the EU MDR? The answer may constrain P3 and G7.
+- [ ] L2. GDPR: legal basis, data controller, records of processing, and whether a data protection impact assessment is needed.
+- [ ] L3. Privacy policy and terms of use.
+- [ ] L4. Medical disclaimer wording and where it appears.
+- [ ] L5. Copyright of cited content (see K2 and K3).
+- [ ] L6. Legal entity: personal project, association, or foundation? Affects contracts, funding, and liability.
+
+## S. Scientific governance
+
+- [ ] S1. Scientific advisors: who reviews content, and how they are recruited.
+- [ ] S2. Review process for content before it is published.
+- [ ] S3. Corrections policy: how users report errors and how fixes are shown.
+- [ ] S4. Conflict of interest policy.
+- [ ] S5. Methodology document: how ORIGO researches, so others can audit it.
+
+## B. Brand and communication
+
+- [ ] B1. Logo and visual identity.
+- [ ] B2. Domain.
+- [ ] B3. Tone of voice for families versus professionals.
+- [ ] B4. Communication channels and launch plan.
+
+## F. Sustainability
+
+- [ ] F1. Running costs estimate.
+- [ ] F2. Funding: self-funded, donations, grants, or partnerships.
+- [ ] F3. Long-term maintenance: what happens if the founder stops working on it.
+
+## R. Roadmap
+
+- [ ] R1. Phases and their exit criteria (the earlier proposal: knowledge base, dossier, agents, discovery, open platform).
+- [ ] R2. First milestone date, if any.

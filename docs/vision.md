@@ -33,6 +33,8 @@ ORIGO follows the approach of Polaris, a patient-led research system that organi
 
 ## Open questions
 
+The full list lives in [definition-backlog.md](definition-backlog.md). The ones below came out of the first definition session.
+
 - [ ] Interview a parent who went through a TAR diagnosis: what they knew, what they searched for, and what was missing.
 - [ ] Choose the first deliverable: knowledge base, specialist directory, or consultation document.
 - [x] Choose a license for code and for knowledge content: Apache-2.0 for code, CC BY 4.0 for knowledge content.
