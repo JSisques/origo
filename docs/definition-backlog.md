@@ -53,7 +53,8 @@ These items block most of the others. Answer them first, in this order:
 
 ## K. Knowledge base
 
-- [ ] K1. Sources for the first version: PubMed, Europe PMC, Orphanet, OMIM, ClinVar, ClinGen, ClinicalTrials.gov, OpenAlex. Which ones, and in what order?
+- [ ] K1. Sources for the first version: PubMed, Europe PMC, Orphanet, OMIM, ClinVar, ClinGen, ClinicalTrials.gov, OpenAlex. Which ones, and in what order? Decided so far: published literature only, retrieved through a RAG, and no answer without a source fragment (see [first-deliverable.md](first-deliverable.md)). Still open: which of the candidate sources the five questions need.
+- [ ] K12. Family lived experience (later phase): a separate section, never mixed with literature or evidence labels, clearly marked as not scientific evidence. Needs consent, moderation, and anonymization first (PD and C blocks).
 - [ ] K2. Terms of use of each source: what can be stored, cached, and redistributed.
 - [ ] K3. What ORIGO stores per publication: metadata, abstract, own summary, extracted claims. Full text is never stored without a license that allows it.
 - [ ] K4. Unit of knowledge: what a "claim" is, which fields it has, and how it links to its source fragment and version.

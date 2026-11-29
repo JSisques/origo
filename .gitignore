@@ -20,6 +20,7 @@ coverage/
 
 # Local tooling
 .atl/
+.codegraph/
 .DS_Store
 
 # Secrets
