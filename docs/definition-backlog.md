@@ -34,8 +34,8 @@ These items block most of the others. Answer them first, in this order:
 
 - [ ] P1. Problem statement: what does a family or a person with TAR fail to find today, in one paragraph backed by the user research in U1?
 - [x] P2. First audience: families with a recent TAR diagnosis. Technical content for researchers comes later. See [first-deliverable.md](first-deliverable.md).
-- [x] P3. First deliverable: plain-language answers to the five questions a family asks after a TAR diagnosis, each based on real literature with its source and reviewed by a professional before publishing. See [first-deliverable.md](first-deliverable.md).
-- [x] P4. Scope of the first version: the five questions only. Out for now: specialist directory, private dossier, consultation documents, researcher content. See [first-deliverable.md](first-deliverable.md).
+- [x] P3. First deliverable: a platform with a plain-language landing page about TAR, a scientific articles section, and Rex, an AI assistant that answers from the literature and checks every sentence against its source fragment before sending. Replaced the five reviewed answers on 2026-12-01. See [first-deliverable.md](first-deliverable.md).
+- [x] P4. Scope of the first version: landing page, articles section, Rex, and a public section of questions no study answers. Out for now: specialist directory, private dossier, consultation documents, family experience. See [first-deliverable.md](first-deliverable.md#scope).
 - [ ] P5. Success criteria: what observable fact means the first version worked?
 - [ ] P6. Languages: Spanish, English, or both from the start? Who translates medical content?
 - [ ] P7. Access model: fully public, accounts required, or both?
@@ -45,6 +45,8 @@ These items block most of the others. Answer them first, in this order:
 - [ ] P11. Questions for later versions, kept out of the first five on purpose:
   - "Is there a cure?" (families). Needs a decision on treatment and clinical trial content; a trial registry entry is not published literature.
   - "What are the chances that a person with TAR has a child with TAR? Will every child have it?" (adults living with TAR, see U2).
+- [ ] P12. Later idea: Rex writes the landing page instead of the team.
+- [ ] P13. Scientific articles section: what it shows and how it is organized.
 
 ## U. User research
 
@@ -138,6 +140,7 @@ These items block most of the others. Answer them first, in this order:
 ## L. Legal and compliance
 
 - [x] L1. Medical device regulation: the first deliverable most likely does not qualify as medical device software, because it gives general information not directed to individual patients. Features that combine a person's data with medical knowledge to inform their care likely do, and need a specialist opinion before they are built. Under the AI Act, reviewed answers with a person holding editorial responsibility need no AI label; a chat interface must say it is an AI. See [research/l1-regulation.md](research/l1-regulation.md).
+- [ ] L1b. Re-check L1 for Rex: a Q&A assistant is "borderline" under the MDR (out of scope only while answers stay general), and Article 50(1) of the AI Act requires telling users they talk to an AI. Rex's answers have no human review, so the Article 50(4) exemption does not cover them; still open whether answers to one user count as text published to inform the public.
 - [x] L1a. Intended purpose statement: general, sourced information about TAR; not for decisions about the diagnosis or treatment of a specific person. See [intended-purpose.md](intended-purpose.md).
 - [ ] L2. GDPR: legal basis, data controller, records of processing, and whether a data protection impact assessment is needed.
 - [ ] L3. Privacy policy and terms of use.
@@ -147,7 +150,7 @@ These items block most of the others. Answer them first, in this order:
 
 ## S. Scientific governance
 
-- [ ] S1. Scientific advisors: who reviews content, and how they are recruited. For the first version, one reviewer with a medical background is enough (five answers); still to confirm who.
+- [ ] S1. Scientific advisors: who reviews content, and how they are recruited. For the first version, one reviewer with a medical background for the landing page and other static content; still to confirm who.
 - [ ] S2. Review process for content before it is published.
 - [ ] S3. Corrections policy: how users report errors and how fixes are shown.
 - [ ] S4. Conflict of interest policy.
@@ -155,7 +158,7 @@ These items block most of the others. Answer them first, in this order:
 
 ## B. Brand and communication
 
-- [ ] B1. Logo and visual identity.
+- [ ] B1. Logo and visual identity. The mascot is Rex, a T-Rex; check with families (U1) whether a short-armed mascot feels warm or hurtful for a condition that affects the arms.
 - [ ] B2. Domain.
 - [ ] B3. Tone of voice for families versus professionals.
 - [ ] B4. Communication channels and launch plan.
