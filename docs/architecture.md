@@ -47,3 +47,17 @@ One PostgreSQL database with pgvector and full-text search (backlog A5).
 | A fragment, its embedding, and its claims are written in one transaction | If the worker fails halfway, no claim points to a fragment that does not exist |
 
 Still open: the embedding model (with the AI provider, backlog G4) and hosting (A8).
+
+## AI models
+
+Rex uses two models with different jobs, and they can come from different providers (backlog G4).
+
+| Model | Sees | Provider criteria | Reason |
+|-------|------|-------------------|--------|
+| Writer (`api`) | The person's original question, which can include a child's name, age, and lab values | EU servers, no retention, data processing agreement, no training on user data | It is the only model that sees personal data |
+| Checker (`grounding`) | Sentences of the answer and source fragments only | Best available quality, from any provider | It is the last barrier: if it misses "34 patients" becoming "most children", the error reaches the family |
+
+- A weaker writer is an acceptable cost. Every sentence goes through the checker, so lower writing quality means more "no reliable information" answers, not more wrong ones.
+- Answers never contain personal data. Asking the writer is not enough, because a model can repeat data it was told not to; a filter, the same one that generalizes stored questions, removes it before the answer is sent to the checker.
+
+Still open: the concrete providers and models, the embedding model, and cost limits (G9).
