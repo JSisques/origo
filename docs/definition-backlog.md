@@ -46,7 +46,7 @@ These items block most of the others. Answer them first, in this order:
   - "Is there a cure?" (families). Needs a decision on treatment and clinical trial content; a trial registry entry is not published literature.
   - "What are the chances that a person with TAR has a child with TAR? Will every child have it?" (adults living with TAR, see U2).
 - [ ] P12. Later idea: Rex writes the landing page instead of the team.
-- [ ] P13. Scientific articles section: what it shows and how it is organized.
+- [x] P13. Scientific articles section: for researchers. Each study page shows its claims, each with an evidence label and the later studies that confirm or contradict it, plus the public list of unanswered questions. See [first-deliverable.md](first-deliverable.md#scientific-articles-section).
 
 ## U. User research
 
@@ -62,10 +62,10 @@ These items block most of the others. Answer them first, in this order:
 - [ ] K12. Family lived experience (later phase): a separate section, never mixed with literature or evidence labels, clearly marked as not scientific evidence. Needs consent, moderation, and anonymization first (PD and C blocks).
 - [ ] K2. Terms of use of each source: what can be stored, cached, and redistributed.
 - [ ] K3. What ORIGO stores per publication: metadata, abstract, own summary, extracted claims. Full text is never stored without a license that allows it.
-- [ ] K4. Unit of knowledge: what a "claim" is, which fields it has, and how it links to its source fragment and version.
+- [ ] K4. Unit of knowledge: what a "claim" is, which fields it has, and how it links to its source fragment and version. Decided so far: the claim, not the study, carries the evidence label, because one study can make claims that are later confirmed and others that are contradicted (P13).
 - [ ] K5. Criteria for each evidence label: what exactly makes a claim verified versus inferred.
 - [ ] K6. Who assigns and reviews labels: a person, an agent, or both? Who has the final word?
-- [ ] K7. Contradictions: how two sources that disagree are shown.
+- [ ] K7. Contradictions: how two sources that disagree are shown. Decided so far: on each claim, the later studies that confirm or contradict it, with links (P13).
 - [ ] K8. Update cadence: how often sources are checked for new publications, and how a refuted claim is handled.
 - [ ] K9. Deduplication: how the same study from several sources is detected.
 - [ ] K10. Knowledge areas and taxonomy: genetics, hematology, skeletal, research network, therapeutics. Final list and how topics are tagged.
