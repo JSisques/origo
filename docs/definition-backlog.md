@@ -42,6 +42,9 @@ These items block most of the others. Answer them first, in this order:
 - [ ] P8. How ORIGO presents the golden rule in the interface, so a user understands why a question is referred.
 - [ ] P9. Consultation document: which sections, for which specialist (hematology, orthopedics, genetics), and in what format (PDF, print, shareable link)?
 - [ ] P10. Name, tagline, and how ORIGO describes itself to each audience.
+- [ ] P11. Questions for later versions, kept out of the first five on purpose:
+  - "Is there a cure?" (families). Needs a decision on treatment and clinical trial content; a trial registry entry is not published literature.
+  - "What are the chances that a person with TAR has a child with TAR? Will every child have it?" (adults living with TAR, see U2).
 
 ## U. User research
 
@@ -53,7 +56,7 @@ These items block most of the others. Answer them first, in this order:
 
 ## K. Knowledge base
 
-- [ ] K1. Sources for the first version: PubMed, Europe PMC, Orphanet, OMIM, ClinVar, ClinGen, ClinicalTrials.gov, OpenAlex. Which ones, and in what order? Decided so far: published literature only, retrieved through a RAG, and no answer without a source fragment (see [first-deliverable.md](first-deliverable.md)). Still open: which of the candidate sources the five questions need.
+- [x] K1. Sources for the first version: source fragments come only from original studies found through PubMed and Europe PMC. Orphanet, OMIM, and ClinGen are maps to find key studies and are never cited. OpenAlex tracks later studies that cite the ones used (input for K8). ClinVar and ClinicalTrials.gov are out. See [first-deliverable.md](first-deliverable.md#sources).
 - [ ] K12. Family lived experience (later phase): a separate section, never mixed with literature or evidence labels, clearly marked as not scientific evidence. Needs consent, moderation, and anonymization first (PD and C blocks).
 - [ ] K2. Terms of use of each source: what can be stored, cached, and redistributed.
 - [ ] K3. What ORIGO stores per publication: metadata, abstract, own summary, extracted claims. Full text is never stored without a license that allows it.

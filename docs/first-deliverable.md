@@ -24,6 +24,18 @@ Families with a recent TAR diagnosis, prenatal or at birth. Existing references 
 4. A person with a medical background reviews the full answer for errors and for anything that would confuse or mislead a family.
 5. Publish with its sources, its evidence labels, and the date of review.
 
+## Sources
+
+Sources are chosen by what the five questions need and what the golden rule allows, not by their general quality.
+
+| Source | Role in the first version | Why |
+|--------|---------------------------|-----|
+| PubMed, Europe PMC | The only source of fragments: original studies | Each sentence must trace back to what a study actually reports |
+| Orphanet, OMIM, ClinGen | Maps to find key studies; never cited | Expert summaries generalize: "in our series of 34 patients" can become "most children" |
+| OpenAlex | Tracks later studies that cite the ones used | Shows when a claim is confirmed or contradicted (backlog K8) |
+| ClinVar | Out | Interpreting one person's variant is an individual question, referred to genetic counseling |
+| ClinicalTrials.gov | Out | No question in the first five needs it, and a trial registry entry is not published literature |
+
 ## Scope
 
 | In | Out for now |
