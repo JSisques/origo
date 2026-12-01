@@ -13,7 +13,7 @@ Families with a recent TAR diagnosis, prenatal or at birth, come first. Existing
 | Piece | What it is | Who writes it |
 |-------|------------|---------------|
 | Landing page | A general explanation of what TAR is, for people with no medical background | The ORIGO team, once; reviewed and static |
-| Scientific articles | A section with the literature on TAR | To be defined |
+| Scientific articles | A section for researchers: the claims in each study, with their evidence labels and the later studies that confirm or contradict them | Built from the literature; who extracts and labels claims is open (backlog K6) |
 | Rex | An AI assistant (mascot: a T-Rex) that "translates" the literature into the language of the person asking | Generated for each question, from source fragments |
 | Open questions | Real questions people ask about TAR that no published study answers | Generalized automatically from Rex's unanswered questions |
 
@@ -25,6 +25,27 @@ Families with a recent TAR diagnosis, prenatal or at birth, come first. Existing
 4. If a sentence fails the check, or no fragment answers the question, Rex does not send the answer. It says instead: "I found no published information that answers this reliably. It is a good question for your child's hematologist."
 5. Questions about a specific person are always referred to a professional (see [intended-purpose.md](intended-purpose.md)).
 6. Rex tells users it is an AI, and asks them not to include names or details that identify anyone.
+
+## Scientific articles section
+
+For researchers; families go to Rex. A researcher already has PubMed, which lists the same articles, so listing them adds nothing. What ORIGO adds is what it extracts from them.
+
+A PubMed record shows title, authors, journal, date, abstract, a full-text link, and similar articles. It does not show which later studies confirm or contradict a study, which claims the study makes, or how reliable each claim is.
+
+Each study page in ORIGO shows:
+
+- Basic data and a link to PubMed.
+- The claims the study makes, each with its evidence label.
+- For each claim, the later studies that confirm or contradict it, with links.
+
+Labels go on claims, not on whole studies (decision D5). In a hypothetical example, a study from 1988 says both "the bleeding risk decreases after the first year" and "most patients need wrist surgery"; if a 2015 study confirms the first and contradicts the second, a single label for the 1988 study would be "half right" and would tell the researcher nothing.
+
+The section serves two moments:
+
+| Researcher | What helps |
+|------------|------------|
+| Starting to study TAR | Which claims are confirmed and which are contradicted, kept up to date through OpenAlex |
+| Choosing what to study | The public list of questions no study answers (see [Unanswered questions](#unanswered-questions)) |
 
 ## Unanswered questions
 
@@ -72,7 +93,7 @@ Sources are chosen by what family questions need and what the golden rule allows
 | In | Out for now |
 |----|-------------|
 | Landing page, written and reviewed by the team | Landing page written by Rex (idea for later) |
-| Scientific articles section (to be defined) | Specialist and center directory |
+| Scientific articles section, with claims and their confirmations or contradictions | Specialist and center directory |
 | Rex, with sources and evidence labels for each sentence | Experience shared by other families (backlog K12) |
 | Public Open questions section | Private patient dossier |
 | | Consultation documents for professionals |
@@ -80,7 +101,6 @@ Sources are chosen by what family questions need and what the golden rule allows
 
 ## Open
 
-- What the scientific articles section shows and how it is organized.
 - Whether a T-Rex, with its short arms, works as a mascot for a condition that affects the arms: check with families (backlog U1).
 - Regulatory status of Rex: a Q&A assistant is borderline under the MDR, and the AI Act requires telling users they talk to an AI (backlog L1b).
 - Who reviews the landing page (backlog S1).
