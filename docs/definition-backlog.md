@@ -104,7 +104,7 @@ These items block most of the others. Answer them first, in this order:
 - [ ] G1. Which agents exist in the first version (literature, genetics, hematology, skeletal, therapeutics, clinical, evidence reviewer, orchestrator)? Start with fewer.
 - [ ] G2. Responsibilities and allowed sources of each agent.
 - [ ] G3. Orchestration: OpenCode or Gentle AI, or a custom orchestrator inside the monorepo?
-- [ ] G4. Model providers and models, and the criteria to choose them (quality, cost, data terms).
+- [ ] G4. Model providers and models, and the criteria to choose them (quality, cost, data terms). Decided so far: the writer, which sees personal data, needs EU servers, no retention, a data processing agreement, and no training on user data; the checker sees no personal data and uses the best available quality. See [architecture.md](architecture.md#ai-models). Still open: concrete providers, models, and the embedding model.
 - [ ] G5. Grounding rule: an agent cannot state a claim without a stored source fragment.
 - [ ] G6. Cross-review: how the evidence reviewer checks other agents' output.
 - [ ] G7. How the golden rule is enforced in agent answers (detect individual-decision questions and refer).

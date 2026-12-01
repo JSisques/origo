@@ -74,7 +74,8 @@ A parent does not write "Can babies with TAR go to daycare?". They write "My dau
 
 - The original question is never stored. It is rewritten into a general question at the moment it is asked, and only the general version is kept: "Can babies with TAR and low platelets go to daycare?"
 - Removing the name is not enough. In a rare disease, age, condition, lab values, and a date can identify one child, so the general version drops all of them unless the question needs them in general form ("low platelets", not "20,000").
-- The original question still reaches the AI model provider to be answered. Choosing that provider needs a data processing agreement, no training on user data, and a known retention period and location (backlog G4, PD5, L2).
+- The original question still reaches the AI model provider that writes the answer. That provider needs EU servers, no retention, a data processing agreement, and no training on user data (see [architecture.md](architecture.md#ai-models), backlog G4, PD5, L2).
+- Rex's answers never contain personal data. A filter enforces it before the answer goes to the checking model, which may use a different provider.
 
 ## The five questions
 
