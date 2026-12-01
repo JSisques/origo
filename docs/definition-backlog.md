@@ -118,7 +118,7 @@ These items block most of the others. Answer them first, in this order:
 - [x] A2. Package manager and Node version: pnpm 10.34.6 or later, Node 24 or later (`.nvmrc`).
 - [ ] A3. Backend framework (NestJS was proposed) and API style.
 - [ ] A4. Frontend framework (Next.js was proposed).
-- [ ] A5. Database and search: PostgreSQL with pgvector and full-text search, or something else.
+- [x] A5. Database and search: one PostgreSQL database with pgvector and full-text search, used for hybrid search (by meaning and by exact term). No separate vector database. See [architecture.md](architecture.md#database-and-search).
 - [ ] A6. Storage for source documents and metadata.
 - [ ] A7. Ingestion workers: queue, scheduling, and retries.
 - [ ] A8. Hosting and environments (local, staging, production), and their cost.

@@ -34,3 +34,16 @@ The `knowledge/` folder holds knowledge content; whether it stays as files, move
 | `worker` | Yes | Yes |
 
 Package names are a proposal and can change before the first package is created.
+
+## Database and search
+
+One PostgreSQL database with pgvector and full-text search (backlog A5).
+
+| Decision | Reason |
+|----------|--------|
+| Hybrid search: by meaning and by exact term | A parent asks "¿dónde le pondrán la vía?" and the article says "venous access": no shared words, different languages, same meaning, so a keyword search misses it. A researcher searching "RBM8A" needs that exact gene, not genes with a similar meaning |
+| One PostgreSQL database for both searches | One system to maintain for a project run by one person |
+| No separate vector database | A PubMed search for "thrombocytopenia absent radius" OR "TAR syndrome" returned 220 articles on 2026-12-01. Split into fragments, that is tens of thousands at most; dedicated vector databases are built for hundreds of millions |
+| A fragment, its embedding, and its claims are written in one transaction | If the worker fails halfway, no claim points to a fragment that does not exist |
+
+Still open: the embedding model (with the AI provider, backlog G4) and hosting (A8).
