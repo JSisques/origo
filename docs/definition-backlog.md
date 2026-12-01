@@ -109,7 +109,7 @@ These items block most of the others. Answer them first, in this order:
 - [ ] G6. Cross-review: how the evidence reviewer checks other agents' output.
 - [ ] G7. How the golden rule is enforced in agent answers (detect individual-decision questions and refer).
 - [ ] G8. Evaluation: test questions with expected answers, and how regressions are detected.
-- [ ] G9. Cost limits per query and per month.
+- [ ] G9. Cost limits per query and per month. Decided so far: a permissive topic filter before retrieval, a rate limit, a generous daily limit per IP, an invisible human check, and a global monthly spending cap. See [first-deliverable.md](first-deliverable.md#limits-on-rex). Still open: exact numbers and what people see when the cap is reached.
 - [ ] G10. Logging: what is logged, and that no private data ends up in logs.
 
 ## A. Architecture and stack
