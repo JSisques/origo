@@ -2,6 +2,8 @@
 
 Research note for backlog item L1, written on 2026-11-29. It reads the official guidance; it is not legal advice. Confirm with a regulatory specialist before building any feature marked "likely in scope" below.
 
+> **Update, 2026-12-01.** The first deliverable changed: it now includes Rex, a live AI assistant, instead of five reviewed answers. Rex falls in the "borderline" Q&A row below, and Article 50(1) applies. This note has not been redone for Rex yet; see backlog L1b.
+
 ## Answer
 
 The first deliverable, as defined in [first-deliverable.md](../first-deliverable.md), most likely does not qualify as medical device software (MDSW) under the EU MDR, because it publishes general information that is not directed to individual patients. That status depends on how ORIGO describes its own purpose, and it changes as soon as ORIGO processes data about a specific person to inform their care.
