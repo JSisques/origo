@@ -28,7 +28,7 @@ These items block most of the others. Answer them first, in this order:
 - [x] Evidence labels: verified, inferred, experimental, unverified, refuted. See [README](../README.md#evidence-labels).
 - [x] Data boundary: no real clinical or genetic data in the public repository. See [vision.md](vision.md), D7.
 - [x] Licenses: Apache-2.0 for code, CC BY 4.0 for knowledge content. See [README](../README.md#license).
-- [x] Repository: monorepo with pnpm and Turborepo, versioned with Release Please, dependencies updated by Renovate. Layout still open (A1).
+- [x] Repository: monorepo with pnpm and Turborepo, versioned with Release Please, dependencies updated by Renovate. Layout in [architecture.md](architecture.md) (A1).
 
 ## P. Product
 
@@ -114,7 +114,7 @@ These items block most of the others. Answer them first, in this order:
 
 ## A. Architecture and stack
 
-- [ ] A1. Turborepo layout: which apps and packages (for example web, API, ingestion workers, shared types, knowledge content).
+- [x] A1. Turborepo layout: apps `web`, `api`, and `worker`; packages `contract` (shared claim definition, no AI dependencies) and `grounding` (fragment check, used by `api` and `worker`). See [architecture.md](architecture.md).
 - [x] A2. Package manager and Node version: pnpm 10.34.6 or later, Node 24 or later (`.nvmrc`).
 - [ ] A3. Backend framework (NestJS was proposed) and API style.
 - [ ] A4. Frontend framework (Next.js was proposed).
