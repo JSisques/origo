@@ -36,8 +36,8 @@ These items block most of the others. Answer them first, in this order:
 - [x] P2. First audience: families with a recent TAR diagnosis. Technical content for researchers comes later. See [first-deliverable.md](first-deliverable.md).
 - [x] P3. First deliverable: a platform with a plain-language landing page about TAR, a scientific articles section, and Rex, an AI assistant that answers from the literature and checks every sentence against its source fragment before sending. Replaced the five reviewed answers on 2026-12-01. See [first-deliverable.md](first-deliverable.md).
 - [x] P4. Scope of the first version: landing page, articles section, Rex, and a public section of questions no study answers. Out for now: specialist directory, private dossier, consultation documents, family experience. See [first-deliverable.md](first-deliverable.md#scope).
-- [ ] P5. Success criteria: what observable fact means the first version worked?
-- [ ] P6. Languages: Spanish, English, or both from the start? Who translates medical content?
+- [x] P5. Success criteria: six months after launch, 10 families use ORIGO, 5 out of 10 Rex answers with content are rated helpful (initial hypothesis), 3 to 5 interviewed parents can explain TAR in their own words, and no reported error passed the fragment check. See [first-deliverable.md](first-deliverable.md#success-criteria).
+- [ ] P6. Languages: Spanish, English, or both from the start? Who translates medical content? Decided so far: ORIGO is not limited to Spanish speakers.
 - [ ] P7. Access model: fully public, accounts required, or both?
 - [ ] P8. How ORIGO presents the golden rule in the interface, so a user understands why a question is referred.
 - [ ] P9. Consultation document: which sections, for which specialist (hematology, orthopedics, genetics), and in what format (PDF, print, shareable link)?
