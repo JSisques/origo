@@ -38,6 +38,20 @@ Plain language is the default because the two possible errors are not equal. A h
 5. Questions about a specific person are always referred to a professional (see [intended-purpose.md](intended-purpose.md)).
 6. Rex tells users it is an AI, and asks them not to include names or details that identify anyone.
 
+## Limits on Rex
+
+Rex only talks about TAR, and nobody can use it without limit. Off-topic questions are already safe: semantic search always returns the closest fragments, even unrelated ones, but the fragment check stops any answer they do not support. The problem is cost: a request for a potato recipe still spends an embedding, the writer, and the checker to end in "I don't know".
+
+| Layer | What it does | Reason |
+|-------|--------------|--------|
+| Topic filter, before retrieval | A cheap check decides whether the question is about TAR. When in doubt, it lets the question through | Saves model calls on off-topic questions. It judges what the question is about, not its words: "Give me a potato recipe" is blocked, "Can my baby with TAR eat potatoes?" is not. Blocking a parent is worse than spending a few cents |
+| Rate limit | A few questions per minute | A person reads and thinks between questions; a script sends many per second |
+| Daily limit per IP | Generous, in the order of 100 to 200 questions | Families in the same hospital share one IP, and a TAR diagnosis usually happens in a hospital. A script asking once a minute reaches 1,440 a day |
+| Human check | An invisible check when the chat opens (for example Cloudflare Turnstile) | Stops scripts before they ask |
+| Global spending cap | A monthly budget; when it runs out, Rex stops | The last barrier if a script rotates IPs: it can cost the month's budget, never more (backlog G9) |
+
+Still open: exact numbers, and what people see when the global cap is reached.
+
 ## Scientific articles section
 
 For researchers; families go to Rex. A researcher already has PubMed, which lists the same articles, so listing them adds nothing. What ORIGO adds is what it extracts from them.
