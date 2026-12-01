@@ -91,6 +91,17 @@ A parent does not write "Can babies with TAR go to daycare?". They write "My dau
 - The original question still reaches the AI model provider that writes the answer. That provider needs EU servers, no retention, a data processing agreement, and no training on user data (see [architecture.md](architecture.md#ai-models), backlog G4, PD5, L2).
 - Rex's answers never contain personal data. A filter enforces it before the answer goes to the checking model, which may use a different provider.
 
+## Success criteria
+
+A working system (the chat answers, the site is up, documents are stored correctly) is necessary but is not success. If no family used ORIGO in six months, it would work and still have failed. Success is measured on families, six months after launch:
+
+| Signal | Target | How it is measured |
+|--------|--------|--------------------|
+| Families using ORIGO | 10 | Count of families, and where they came from (associations, hospitals) |
+| "Did this help you?" | 5 out of 10 answers with content get "Yes". Initial hypothesis, revised with the first real data | Yes and No buttons under each Rex answer. Only the vote is stored, not the question or any personal data (decision D14). "No reliable information" answers are measured apart, since few "Yes" votes there is expected |
+| Understanding | 3 to 5 parents who used ORIGO can explain in their own words what TAR is | Interviews (backlog U1). The slowest signal and the only one that measures understanding: a "Yes" button can be clicked out of politeness |
+| Safety | No reported error that passed the fragment check | Error reports (backlog S3) |
+
 ## The five questions
 
 Kept from the earlier definition as examples of what a family asks after a diagnosis. Still to check with a parent (backlog U1).
