@@ -116,20 +116,21 @@ These items block most of the others. Answer them first, in this order:
 
 - [x] A1. Turborepo layout: apps `web`, `api`, and `worker`; packages `contract` (shared claim definition, no AI dependencies) and `grounding` (fragment check, used by `api` and `worker`). See [architecture.md](architecture.md).
 - [x] A2. Package manager and Node version: pnpm 10.34.6 or later, Node 24 or later (`.nvmrc`).
-- [ ] A3. Backend framework (NestJS was proposed) and API style.
-- [ ] A4. Frontend framework (Next.js was proposed).
+- [ ] A3. Backend framework and API style. Decided so far: NestJS with DDD and CQRS for `api` and `worker`, on the founder's libraries `ddd-kit` and `nestjs-kit`, built in parallel with ORIGO. See [architecture.md](architecture.md#frameworks). Still open: API style, and whether `web` reads study data from the database or through `api` at build time.
+- [x] A4. Frontend framework: Astro with static output, and a React island for the Rex chat. A Next.js server would duplicate `api`, and the site is mostly content. See [architecture.md](architecture.md#frameworks).
 - [x] A5. Database and search: one PostgreSQL database with pgvector and full-text search, used for hybrid search (by meaning and by exact term). No separate vector database. See [architecture.md](architecture.md#database-and-search).
 - [ ] A6. Storage for source documents and metadata.
 - [ ] A7. Ingestion workers: queue, scheduling, and retries.
 - [ ] A8. Hosting and environments (local, staging, production), and their cost.
 - [ ] A9. Authentication, if accounts exist (P7).
 - [ ] A10. Where the `knowledge/` content lives: files in the repository, the database, or both.
+- [ ] A11. Data access in `api` and `worker`: ORM or query builder. Hybrid search needs SQL with pgvector operators and `tsvector`, which TypeORM supports poorly.
 
 ## E. Engineering practices
 
 - [x] E1. CI checks: `code` (format check, then lint, typecheck, test, and build of affected workspaces) and `commits` (commitlint over pull request commits). Both are required on `main`. See `.github/workflows/ci.yml`.
 - [ ] E2. Testing strategy per layer.
-- [ ] E3. Lint and format tools. Prettier is in place, with Husky hooks for commitlint, lint-staged, and `pnpm test:changed`; ESLint, TypeScript, and the test runner come with the first app.
+- [ ] E3. Lint and format tools. Prettier is in place, with Husky hooks for commitlint, lint-staged, and `pnpm test:changed`; ESLint, TypeScript, and the test runner come with the first app. ESLint uses `@jsisques/eslint-config`, finished before the first app (see [architecture.md](architecture.md#shared-libraries)); it still needs Astro support.
 - [ ] E4. Check that blocks clinical or genomic files from being committed, beyond `.gitignore`.
 - [ ] E5. Secrets management.
 - [x] E6. Versioning and releases: Release Please, one version for the whole monorepo, starting at 0.1.0. See `release-please-config.json`.
