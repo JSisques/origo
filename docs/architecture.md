@@ -1,6 +1,6 @@
 # Architecture
 
-How the monorepo is laid out (backlog A1), which frameworks each app uses (A3, A4), and which shared libraries it depends on. Storage, ingestion, and hosting are still open (A6 to A8).
+How the monorepo is laid out (backlog A1), which frameworks each app uses (A3, A4), how `api` is called (A3), how `api` and `worker` reach the database (A11), and which shared libraries the apps depend on. Storage, ingestion, and hosting are still open (A6 to A8).
 
 ## Overview
 
@@ -36,7 +36,7 @@ flowchart LR
   worker --> openalex
   worker --> checker
   worker -- "fragments, embeddings, claims" --> db
-  db -. "study pages at build time<br/>(route still open)" .-> web
+  web -. "build: study data<br/>GET /v1" .-> api
 ```
 
 ## Layout
@@ -90,6 +90,31 @@ Changing `web` later is bounded to one app:
 - The Rex chat is a React component, so it moves to Next.js unchanged.
 - Features that would need an application framework (accounts, P7; private dossier, PD; consultation documents, P9) handle one person's health data and likely qualify as medical device software (L1). They belong in a separate app, which can use Next.js, not in the public site.
 
+## API
+
+`api` exposes a REST API, versioned in the URL (`/v1/...`) and documented with Swagger (backlog A3).
+
+What it exposes in the first version:
+
+| Caller | Operation |
+|--------|-----------|
+| Rex chat (browser) | Send a question and receive the answer |
+| Rex chat (browser) | Vote "Did this help you?" (yes or no) |
+| Error report form | Report an error (S3) |
+| `web` build | Read studies, claims, and open questions to generate the pages |
+
+Paths are set when the endpoints are built.
+
+| Decision | Reason |
+|----------|--------|
+| REST, not GraphQL or tRPC | A few operations with a fixed shape and one client. GraphQL pays off with many clients asking for different data, and in a public API without accounts every open query is abuse surface that has to be limited next to Rex's spending cap. tRPC ties `web` to `api` and fits poorly with NestJS controllers and guards |
+| Request and response schemas in `contract`, written with Zod; Swagger generated from them with `nestjs-zod` | One definition shared by `web` and `api`, validated at runtime, which is why `contract` exists (A1). Swagger's usual class DTOs would need NestJS, and `contract` cannot depend on it |
+| Versioning in the URL (`/v1`) | Built into NestJS (`enableVersioning`). A change that breaks callers goes to `/v2` while `/v1` keeps working |
+| The `web` build reads study data through `api`, never from the database | The build environment (CI, CDN host) gets no database credentials, and `web` does not break when a table changes. If `api` is down, the build fails and the previous night's site stays published. The same read endpoints can later serve researchers |
+| Rex answers with progress events, then the whole answer at the end | D12: if any sentence fails the check, no answer is sent. Rex cannot show sentences as they pass, because the person would already have read sentences 1 and 2 when sentence 3 fails. Progress events ("Searching the studies", "Checking each sentence against its source") carry no answer text, so they break no rule, and they make the wait (topic filter, search, writer, and one check per sentence) look like work, not a failure. They also show the golden rule at work (P8) |
+
+The progress events are a streamed response (server-sent events format). NestJS `@Sse` only works with `GET`, and the question goes in the body of a `POST`, so the stream is written by hand in the controller.
+
 ## Shared libraries
 
 Code conventions come from three libraries owned by the founder, published to public npm and used as normal dependencies.
@@ -100,7 +125,7 @@ Code conventions come from three libraries owned by the founder, published to pu
 | [`ddd-kit`](https://github.com/JSisques/ddd-kit) | Framework-free DDD building blocks: aggregates, value objects, domain events, criteria, repository interfaces | `api`, `worker` | Empty |
 | [`nestjs-kit`](https://github.com/JSisques/nestjs-kit) | NestJS integration: CQRS command handlers, event publishing, logging | `api`, `worker` | Empty |
 
-`ddd-kit` and `nestjs-kit` are extracted from [`@sisques-labs/nestjs-kit`](https://github.com/sisques-labs/nestjs-kit), which already runs in production, split so the domain layer does not depend on NestJS.
+`ddd-kit` and `nestjs-kit` take [`@sisques-labs/nestjs-kit`](https://github.com/sisques-labs/nestjs-kit) as a reference, not as code to copy: many parts are written from scratch. They are split so the domain layer does not depend on NestJS.
 
 ```mermaid
 flowchart TD
@@ -124,20 +149,19 @@ ORIGO still has definition work that needs no code (K4, K5, G5, P6, L1b), so the
 | Order | Library | Why this order |
 |-------|---------|----------------|
 | 1 | `@jsisques/eslint-config` | Smallest, design already settled, and needed as soon as the first app exists (E3). Added later, it would mean fixing code already written |
-| 2 | `ddd-kit` | Extracted from the domain layer of `@sisques-labs/nestjs-kit`: proven code is moved, not invented |
+| 2 | `ddd-kit` | `nestjs-kit` builds on it |
 | 3 | `nestjs-kit` | Builds on `ddd-kit`. Kafka, MongoDB, GraphQL, and RBAC are left out unless a project needs them; ORIGO uses none of them |
 
 Rules:
 
 - One library is finished before the next one starts.
-- Something new enters a kit only when a real project needs it. What does not come from `@sisques-labs/nestjs-kit` is written in ORIGO first and moved to a kit when it repeats.
+- Something enters a kit only when a real project needs it. Otherwise it is written in ORIGO first and moved to a kit when it repeats. Since most of the kits are written from scratch, this rule is what keeps them from growing abstractions no project uses.
 - Versions `0.x` are published to npm from the start, even if incomplete. ORIGO never depends on a local `link:` path, because CI has no such folder; Renovate opens a pull request for each new version and CI shows what breaks.
 
 Still open:
 
 - `@jsisques/eslint-config` has no Astro entry point. The chat island is covered by `react`; `.astro` files need `eslint-plugin-astro`, either as a new entry point or configured in `web`. DDD rules likely do not apply to `web`, which only renders.
 - Whether `contract` builds on `ddd-kit` value objects is decided with the claim definition (K4). `contract` must stay free of NestJS, because `web` uses it.
-- Data access in `api` and `worker`: hybrid search needs SQL with pgvector operators and `tsvector`, which TypeORM supports poorly, so the TypeORM helpers in the kit may not fit (A11).
 
 ## Database and search
 
@@ -151,6 +175,24 @@ One PostgreSQL database with pgvector and full-text search (backlog A5).
 | A fragment, its embedding, and its claims are written in one transaction | If the worker fails halfway, no claim points to a fragment that does not exist |
 
 Still open: the embedding model (with the AI provider, backlog G4) and hosting (A8).
+
+## Data access
+
+`api` and `worker` reach PostgreSQL through [Drizzle](https://orm.drizzle.team), with explicit mapping between domain and database (backlog A11).
+
+| Decision | Reason |
+|----------|--------|
+| Explicit mapping: the aggregate and its database record are different objects, and the repository translates between them | The ORM never touches the domain. The core domain (claim, fragment, evidence label) lives in `contract`, which must stay free of any persistence dependency because `web` uses it |
+| Drizzle | With explicit mapping the ORM only has to speak SQL well. Drizzle has a native `vector` column and distance functions (`cosineDistance`), needs no decorators or `reflect-metadata`, and infers types from the schema. Hybrid search, Rex's central query, stays close to plain SQL |
+| One explicit transaction per fragment | A fragment, its embedding, and its claims are written together (see [Database and search](#database-and-search)) |
+
+Rejected:
+
+| Option | Why not |
+|--------|---------|
+| MikroORM | Its strengths (Unit of Work, embeddables for value objects) pay off when the ORM persists domain entities directly, which explicit mapping rules out. It has no native `vector` type; one would have to be written |
+| TypeORM | Supports `vector` columns, but with explicit mapping Drizzle writes SQL better, and with direct persistence MikroORM fits DDD better. It wins in neither case |
+| Prisma | Supports pgvector through an extension, but generates its own client and schema language, one more layer between the code and the SQL that hybrid search needs |
 
 ## AI models
 
@@ -184,14 +226,17 @@ sequenceDiagram
   A->>A: Human check, rate limit, daily limit per IP, spending cap
   A->>A: Topic filter (lets the question through when in doubt)
   A->>A: Rewrite into a general question, the only version stored
+  A--)W: Progress: searching the studies
   A->>DB: Hybrid search (meaning + exact term)
   DB-->>A: Source fragments
   alt No fragment answers the question
     A-->>W: "I found no published information that answers this reliably..."
   else Fragments found
+    A--)W: Progress: writing the answer
     A->>WM: Original question + fragments
     WM-->>A: Answer, each sentence linked to a fragment
     A->>A: Remove personal data from the answer
+    A--)W: Progress: checking each sentence against its source
     A->>CM: Each sentence + its fragment
     CM-->>A: Supported or not
     alt Every sentence supported
