@@ -62,7 +62,7 @@ These items block most of the others. Answer them first, in this order:
 - [ ] K12. Family lived experience (later phase): a separate section, never mixed with literature or evidence labels, clearly marked as not scientific evidence. Needs consent, moderation, and anonymization first (PD and C blocks).
 - [ ] K2. Terms of use of each source: what can be stored, cached, and redistributed.
 - [ ] K3. What ORIGO stores per publication: metadata, abstract, own summary, extracted claims. Full text is never stored without a license that allows it.
-- [ ] K4. Unit of knowledge: what a "claim" is, which fields it has, and how it links to its source fragment and version. Decided so far: the claim, not the study, carries the evidence label, because one study can make claims that are later confirmed and others that are contradicted (P13).
+- [x] K4. Unit of knowledge: two units. A fragment is a literal piece of a study's text with its location, used by Rex. A claim is what a study holds, with the study's context in its own fields (design, sample size, population), its supporting fragments, and its evidence label. Claims are immutable: every change creates a new version with date and reason. Each Rex answer records the fragments it used. See [knowledge-model.md](knowledge-model.md).
 - [ ] K5. Criteria for each evidence label: what exactly makes a claim verified versus inferred.
 - [ ] K6. Who assigns and reviews labels: a person, an agent, or both? Who has the final word?
 - [ ] K7. Contradictions: how two sources that disagree are shown. Decided so far: on each claim, the later studies that confirm or contradict it, with links (P13).
