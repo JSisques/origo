@@ -17,6 +17,18 @@ Families with a recent TAR diagnosis, prenatal or at birth, come first. Existing
 | Rex | An AI assistant (mascot: a T-Rex) that "translates" the literature into the language of the person asking | Generated for each question, from source fragments |
 | Open questions | Real questions people ask about TAR that no published study answers | Generalized automatically from Rex's unanswered questions |
 
+## Who Rex talks to
+
+Rex is available across the whole site, not only on one page. For families it translates the literature into plain language; for researchers it also helps find articles faster.
+
+| Situation | What Rex does |
+|-----------|---------------|
+| Start of a chat | Asks whether the person has medical knowledge |
+| Rex does not know the level (the person skips the question or the answer is unclear) | Answers in plain language |
+| The person says they do not understand | Switches to plain language, and either summarizes the last messages simply or asks what was unclear |
+
+Plain language is the default because the two possible errors are not equal. A hematologist who gets a plain answer can ask for more detail; a parent who gets a technical answer does not understand it and may misread something about their child.
+
 ## How Rex answers
 
 1. Retrieve the source fragments that answer the question (RAG). Sources are published literature only (see [Sources](#sources)).
