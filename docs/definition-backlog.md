@@ -116,7 +116,7 @@ These items block most of the others. Answer them first, in this order:
 
 - [x] A1. Turborepo layout: apps `web`, `api`, and `worker`; packages `contract` (shared claim definition, no AI dependencies) and `grounding` (fragment check, used by `api` and `worker`). See [architecture.md](architecture.md).
 - [x] A2. Package manager and Node version: pnpm 10.34.6 or later, Node 24 or later (`.nvmrc`).
-- [ ] A3. Backend framework and API style. Decided so far: NestJS with DDD and CQRS for `api` and `worker`, on the founder's libraries `ddd-kit` and `nestjs-kit`, built in parallel with ORIGO. See [architecture.md](architecture.md#frameworks). Still open: API style, and whether `web` reads study data from the database or through `api` at build time.
+- [x] A3. Backend framework and API style: NestJS with DDD and CQRS for `api` and `worker`, on the founder's libraries `ddd-kit` and `nestjs-kit`. REST versioned in the URL (`/v1`), with Zod schemas in `contract` and Swagger generated from them. The `web` build reads study data through `api`. Rex sends progress events, then the whole answer. See [architecture.md](architecture.md#frameworks) and [API](architecture.md#api).
 - [x] A4. Frontend framework: Astro with static output, and a React island for the Rex chat. A Next.js server would duplicate `api`, and the site is mostly content. See [architecture.md](architecture.md#frameworks).
 - [x] A5. Database and search: one PostgreSQL database with pgvector and full-text search, used for hybrid search (by meaning and by exact term). No separate vector database. See [architecture.md](architecture.md#database-and-search).
 - [ ] A6. Storage for source documents and metadata.
@@ -124,7 +124,7 @@ These items block most of the others. Answer them first, in this order:
 - [ ] A8. Hosting and environments (local, staging, production), and their cost.
 - [ ] A9. Authentication, if accounts exist (P7).
 - [ ] A10. Where the `knowledge/` content lives: files in the repository, the database, or both.
-- [ ] A11. Data access in `api` and `worker`: ORM or query builder. Hybrid search needs SQL with pgvector operators and `tsvector`, which TypeORM supports poorly.
+- [x] A11. Data access in `api` and `worker`: Drizzle, with explicit mapping between aggregates and database records, so the ORM never touches the domain. See [architecture.md](architecture.md#data-access).
 
 ## E. Engineering practices
 
