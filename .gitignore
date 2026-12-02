@@ -2,6 +2,9 @@
 private/
 data/private/
 
+# Copyrighted study texts kept for reading: never commit them
+literature/
+
 # Clinical and genomic file formats
 *.vcf
 *.vcf.gz

@@ -60,12 +60,12 @@ These items block most of the others. Answer them first, in this order:
 
 - [x] K1. Sources for the first version: source fragments come only from original studies found through PubMed and Europe PMC. Orphanet, OMIM, and ClinGen are maps to find key studies and are never cited. OpenAlex tracks later studies that cite the ones used (input for K8). ClinVar and ClinicalTrials.gov are out. See [first-deliverable.md](first-deliverable.md#sources).
 - [ ] K12. Family lived experience (later phase): a separate section, never mixed with literature or evidence labels, clearly marked as not scientific evidence. Needs consent, moderation, and anonymization first (PD and C blocks).
-- [ ] K2. Terms of use of each source: what can be stored, cached, and redistributed.
-- [ ] K3. What ORIGO stores per publication: metadata, abstract, own summary, extracted claims. Full text is never stored without a license that allows it.
+- [ ] K2. Terms of use of each source: what can be stored, cached, and redistributed. Decided so far: the first version only stores text from the PMC or Europe PMC open access subset with a license that allows reuse (CC BY or CC0; others one by one), retrieved through the allowed services. "Free full text" in PubMed is not enough. Still open: check-only fragments from closed studies (L5). See [knowledge-model.md](knowledge-model.md#rights-to-store-and-show-text).
+- [ ] K3. What ORIGO stores per publication: metadata, abstract, own summary, extracted claims. Full text is never stored without a license that allows it. Decided so far: closed studies store metadata only, and each fragment records whether it is showable or check only.
 - [x] K4. Unit of knowledge: two units. A fragment is a literal piece of a study's text with its location, used by Rex. A claim is what a study holds, with the study's context in its own fields (design, sample size, population), its supporting fragments, and its evidence label. Claims are immutable: every change creates a new version with date and reason. Each Rex answer records the fragments it used. See [knowledge-model.md](knowledge-model.md).
-- [ ] K5. Criteria for each evidence label: what exactly makes a claim verified versus inferred.
+- [ ] K5. Criteria for each evidence label: what exactly makes a claim verified versus inferred. Decided so far: only a study's own findings support its claims. A background sentence that cites another study ("[1]") points to that study; if it is closed, the claim is a gap. See [first-deliverable.md](first-deliverable.md#coverage-with-open-access-studies).
 - [ ] K6. Who assigns and reviews labels: a person, an agent, or both? Who has the final word?
-- [ ] K7. Contradictions: how two sources that disagree are shown. Decided so far: on each claim, the later studies that confirm or contradict it, with links (P13).
+- [ ] K7. Contradictions: how two sources that disagree are shown. Decided so far: on each claim, the later studies that confirm or contradict it, with links (P13). First real case: recurrence risk of 25% in Hall 1987 versus an empiric 20% in Greenhalgh 2002 (see [first-deliverable.md](first-deliverable.md#coverage-with-closed-studies)).
 - [ ] K8. Update cadence: how often sources are checked for new publications, and how a refuted claim is handled.
 - [ ] K9. Deduplication: how the same study from several sources is detected.
 - [ ] K10. Knowledge areas and taxonomy: genetics, hematology, skeletal, research network, therapeutics. Final list and how topics are tagged.
@@ -146,7 +146,7 @@ These items block most of the others. Answer them first, in this order:
 - [ ] L2. GDPR: legal basis, data controller, records of processing, and whether a data protection impact assessment is needed.
 - [ ] L3. Privacy policy and terms of use.
 - [ ] L4. Medical disclaimer wording and where it appears.
-- [ ] L5. Copyright of cited content (see K2 and K3).
+- [ ] L5. Copyright of cited content (see K2 and K3). Needs a legal opinion before closed studies enter: whether storing check-only fragments falls under the text and data mining exception (Article 4 of Directive (EU) 2019/790), and whether keeping them permanently counts as "necessary". See [knowledge-model.md](knowledge-model.md#later-phase-check-only-fragments).
 - [ ] L6. Legal entity: personal project, association, or foundation? Affects contracts, funding, and liability.
 
 ## S. Scientific governance

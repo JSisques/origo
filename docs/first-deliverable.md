@@ -114,6 +114,37 @@ Kept from the earlier definition as examples of what a family asks after a diagn
 | Q4 | Could another child of mine be born with TAR? | General recurrence information; the family's own risk is a question for genetic counseling |
 | Q5 | Where will they draw blood or place an IV, with arms that are different? | General: what the literature reports about venous access in TAR; the procedure for one child is decided by the care team |
 
+### Coverage with open access studies
+
+Checked on 2026-12-02 against the 20 open access studies with TAR in the title (Europe PMC), by keyword search over the full text and reading the matching sentences. It is an approximation, not a clinical review.
+
+| Question | Coverage | What the open studies hold |
+|----------|----------|----------------------------|
+| Q1 | Covered | Own findings: compound inheritance explains 53 of 55 cases (PMC3428915, license not declared, to review one by one), plus family and case studies under CC BY (PMC9455669, PMC4635577, PMC3849061) |
+| Q2 | Gap | Only background sentences citing older closed studies ("survivors usually have a normal life expectancy [1]", PMC13045293). Own findings are single adult case reports |
+| Q3 | Gap | Only background sentences: platelet counts improving by one to two years of age, cow's milk allergy. Their figures disagree: 47% (PMC9885679) versus about 20% (PMC6913155) |
+| Q4 | Partial | The inheritance mechanism is covered; no study gives its own recurrence figure. The family's own risk is referred to genetic counseling anyway |
+| Q5 | Gap | One case mentions that central lines were placed (PMC4381885); nothing on venous access in general |
+
+With open access studies only, the first version explains what TAR is and its genetics, but not what worries a family most: bleeding, daily care, and outlook. The gaps show which closed studies to pursue first, through their authors or after the legal opinion (backlog L5).
+
+Most answer-like sentences in open studies are background statements in the introduction or discussion that cite older closed studies. They are not the study's own findings and cannot support its claims (backlog K5).
+
+### Coverage with closed studies
+
+Closed studies are not in the first version (see [knowledge-model.md](knowledge-model.md#rights-to-store-and-show-text)), but they show which gaps a later phase could close. Read by hand on 2026-12-02; the PDFs are kept locally in `literature/`, which git ignores.
+
+Greenhalgh et al. 2002, J Med Genet, PMID 12471199: an original study of 34 patients, free to read in PMC but not in the open access subset.
+
+| Question | Coverage | Own findings |
+|----------|----------|--------------|
+| Q2 | Partial | 2 of 34 died prematurely, both in infancy (complex heart disease as a newborn, intracerebral haemorrhage at 3 months). Learning difficulties in 1 case, with atypical features. Limb length correlated inversely with independence in daily activities. Only 3 adults, so no data on life expectancy |
+| Q3 | Covered | Platelet count at birth 7 to 92 × 10⁹/L, 50 or below in 14 of 17 (82%), fluctuating over time. Cow's milk intolerance in 47%, replaced by soy or goat's milk; 30% had gastroenteritis needing intravenous fluids, which can precipitate thrombocytopenia. Both improved with age |
+| Q4 | Covered | Empiric recurrence risk of 4 in 20 siblings (20%). The authors warn it is uncertain, because many families had no more children |
+| Q5 | Gap | Only a figure caption mentions a central venous access line in one child |
+
+Hall 1987 (J Med Genet, PMID 3560171) is a review, so it is a map, not a source (backlog K1). Its prognosis ("a normal life span after the first two years of life") rests on Hall et al. 1969 and expert experience. For Q2, the next studies to obtain are Hall et al. 1969 (Medicine, PMID 4951233, 40 cases) and Hedberg and Lipton 1988 (Am J Pediatr Hematol Oncol, 100 cases). Q5 has no study with its own data: it goes to the open questions section and to the interview with a professional (backlog U3).
+
 ## Sources
 
 Sources are chosen by what family questions need and what the golden rule allows, not by their general quality.
@@ -125,6 +156,8 @@ Sources are chosen by what family questions need and what the golden rule allows
 | OpenAlex | Tracks later studies that cite the ones used | Shows when a claim is confirmed or contradicted (backlog K8) |
 | ClinVar | Out | Interpreting one person's variant is an individual question, referred to genetic counseling |
 | ClinicalTrials.gov | Out | "Is there a cure?" is left for a later version, and a trial registry entry is not published literature |
+
+Fragments in the first version come only from studies in the open access subset with a license that allows reuse. Closed studies enter with metadata only and are never summarized. See [knowledge-model.md](knowledge-model.md#rights-to-store-and-show-text).
 
 ## Scope
 
