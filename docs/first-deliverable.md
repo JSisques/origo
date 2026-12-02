@@ -147,7 +147,7 @@ Hall 1987 (J Med Genet, PMID 3560171) is a review, so it is a map, not a source 
 
 ### Studies outside PubMed
 
-Some TAR literature is in journals that PubMed and Europe PMC do not index. They are out of the first version until backlog K1a is decided.
+Some TAR literature is in journals that PubMed and Europe PMC do not index. They are out of the first version until backlog K1a is decided. Sources in any language are accepted, not only English or Spanish.
 
 Miscione and Primono 1997, "Síndrome TAR con tetrafocomelia", Revista Española de Cirugía Osteoarticular 32: 28-31. Source: <https://revistaespcirugiaosteoarticular.com/article/495>. The website shows 2008, the date it was put online; the PDF says 1997.
 
