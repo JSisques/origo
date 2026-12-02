@@ -145,6 +145,21 @@ Greenhalgh et al. 2002, J Med Genet, PMID 12471199: an original study of 34 pati
 
 Hall 1987 (J Med Genet, PMID 3560171) is a review, so it is a map, not a source (backlog K1). Its prognosis ("a normal life span after the first two years of life") rests on Hall et al. 1969 and expert experience. For Q2, the next studies to obtain are Hall et al. 1969 (Medicine, PMID 4951233, 40 cases) and Hedberg and Lipton 1988 (Am J Pediatr Hematol Oncol, 100 cases). Q5 has no study with its own data: it goes to the open questions section and to the interview with a professional (backlog U3).
 
+### Studies outside PubMed
+
+Some TAR literature is in journals that PubMed and Europe PMC do not index. They are out of the first version until backlog K1a is decided.
+
+Miscione and Primono 1997, "Síndrome TAR con tetrafocomelia", Revista Española de Cirugía Osteoarticular 32: 28-31. Source: <https://revistaespcirugiaosteoarticular.com/article/495>. The website shows 2008, the date it was put online; the PDF says 1997.
+
+| Aspect | Finding |
+|--------|---------|
+| Design | 7 children with TAR and tetraphocomelia at the Garrahan Hospital, Buenos Aires. A severe subgroup: the article puts tetraphocomelia at about 5% of TAR cases |
+| License | The journal declares CC BY 4.0 for the whole site, with no statement on the article itself. CC BY 4.0 dates from 2013, so applying it to a 1997 article has to be confirmed with the journal |
+| Q2 | Normal intelligence listed among the common signs. Leg realignment surgery after age 2, with platelet transfusion before, during, and after the operation |
+| Q3 | Thrombocytopenia from birth that decreases with age. Nosebleeds and post-traumatic bruising common in the first years; strict protection from injury in early childhood |
+| Q5 | Nothing |
+| Limits | No figures or follow-up, own observations mixed with citations, and one error: it calls Holt-Oram syndrome autosomal recessive (it is dominant). Its claims apply only to the tetraphocomelia subgroup |
+
 ## Sources
 
 Sources are chosen by what family questions need and what the golden rule allows, not by their general quality.
