@@ -130,6 +130,21 @@ With open access studies only, the first version explains what TAR is and its ge
 
 Most answer-like sentences in open studies are background statements in the introduction or discussion that cite older closed studies. They are not the study's own findings and cannot support its claims (backlog K5).
 
+### Coverage with closed studies
+
+Closed studies are not in the first version (see [knowledge-model.md](knowledge-model.md#rights-to-store-and-show-text)), but they show which gaps a later phase could close. Read by hand on 2026-12-02; the PDFs are kept locally in `literature/`, which git ignores.
+
+Greenhalgh et al. 2002, J Med Genet, PMID 12471199: an original study of 34 patients, free to read in PMC but not in the open access subset.
+
+| Question | Coverage | Own findings |
+|----------|----------|--------------|
+| Q2 | Partial | 2 of 34 died prematurely, both in infancy (complex heart disease as a newborn, intracerebral haemorrhage at 3 months). Learning difficulties in 1 case, with atypical features. Limb length correlated inversely with independence in daily activities. Only 3 adults, so no data on life expectancy |
+| Q3 | Covered | Platelet count at birth 7 to 92 × 10⁹/L, 50 or below in 14 of 17 (82%), fluctuating over time. Cow's milk intolerance in 47%, replaced by soy or goat's milk; 30% had gastroenteritis needing intravenous fluids, which can precipitate thrombocytopenia. Both improved with age |
+| Q4 | Covered | Empiric recurrence risk of 4 in 20 siblings (20%). The authors warn it is uncertain, because many families had no more children |
+| Q5 | Gap | Only a figure caption mentions a central venous access line in one child |
+
+Hall 1987 (J Med Genet, PMID 3560171) is a review, so it is a map, not a source (backlog K1). Its prognosis ("a normal life span after the first two years of life") rests on Hall et al. 1969 and expert experience. For Q2, the next studies to obtain are Hall et al. 1969 (Medicine, PMID 4951233, 40 cases) and Hedberg and Lipton 1988 (Am J Pediatr Hematol Oncol, 100 cases). Q5 has no study with its own data: it goes to the open questions section and to the interview with a professional (backlog U3).
+
 ## Sources
 
 Sources are chosen by what family questions need and what the golden rule allows, not by their general quality.
