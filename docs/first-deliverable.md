@@ -114,6 +114,22 @@ Kept from the earlier definition as examples of what a family asks after a diagn
 | Q4 | Could another child of mine be born with TAR? | General recurrence information; the family's own risk is a question for genetic counseling |
 | Q5 | Where will they draw blood or place an IV, with arms that are different? | General: what the literature reports about venous access in TAR; the procedure for one child is decided by the care team |
 
+### Coverage with open access studies
+
+Checked on 2026-12-02 against the 20 open access studies with TAR in the title (Europe PMC), by keyword search over the full text and reading the matching sentences. It is an approximation, not a clinical review.
+
+| Question | Coverage | What the open studies hold |
+|----------|----------|----------------------------|
+| Q1 | Covered | Own findings: compound inheritance explains 53 of 55 cases (PMC3428915, license not declared, to review one by one), plus family and case studies under CC BY (PMC9455669, PMC4635577, PMC3849061) |
+| Q2 | Gap | Only background sentences citing older closed studies ("survivors usually have a normal life expectancy [1]", PMC13045293). Own findings are single adult case reports |
+| Q3 | Gap | Only background sentences: platelet counts improving by one to two years of age, cow's milk allergy. Their figures disagree: 47% (PMC9885679) versus about 20% (PMC6913155) |
+| Q4 | Partial | The inheritance mechanism is covered; no study gives its own recurrence figure. The family's own risk is referred to genetic counseling anyway |
+| Q5 | Gap | One case mentions that central lines were placed (PMC4381885); nothing on venous access in general |
+
+With open access studies only, the first version explains what TAR is and its genetics, but not what worries a family most: bleeding, daily care, and outlook. The gaps show which closed studies to pursue first, through their authors or after the legal opinion (backlog L5).
+
+Most answer-like sentences in open studies are background statements in the introduction or discussion that cite older closed studies. They are not the study's own findings and cannot support its claims (backlog K5).
+
 ## Sources
 
 Sources are chosen by what family questions need and what the golden rule allows, not by their general quality.
