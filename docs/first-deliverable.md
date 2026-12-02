@@ -126,6 +126,8 @@ Sources are chosen by what family questions need and what the golden rule allows
 | ClinVar | Out | Interpreting one person's variant is an individual question, referred to genetic counseling |
 | ClinicalTrials.gov | Out | "Is there a cure?" is left for a later version, and a trial registry entry is not published literature |
 
+Fragments in the first version come only from studies in the open access subset with a license that allows reuse. Closed studies enter with metadata only and are never summarized. See [knowledge-model.md](knowledge-model.md#rights-to-store-and-show-text).
+
 ## Scope
 
 | In | Out for now |
